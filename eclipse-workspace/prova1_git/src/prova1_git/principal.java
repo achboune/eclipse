@@ -6,6 +6,7 @@ public class principal {
 		System.out.print("Hola");
 		System.out.print("suc");
 		System.out.print("suc");
+		System.out.print("quarta");
 	}
 
 }
